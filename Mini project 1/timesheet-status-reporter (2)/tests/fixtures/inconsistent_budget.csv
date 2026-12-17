@@ -1,0 +1,3 @@
+entry_id,employee,project,task,date,hours,budget_hours
+I1,EMP-1,Alpha,Task,2026-11-02,4,100
+I2,EMP-1,Alpha,Task,2026-11-03,4,150
