@@ -1,8 +1,0 @@
-Project: {{project}}
-Budget hours: {{budget_hours}}
-Hours logged: {{total_hours}}
-Budget used: {{budget_used_pct}}
-Status: {{status}}
-Facts: {{context}}
-
-Explain in 1-2 sentences why this project has this status, using the budget-used figures.

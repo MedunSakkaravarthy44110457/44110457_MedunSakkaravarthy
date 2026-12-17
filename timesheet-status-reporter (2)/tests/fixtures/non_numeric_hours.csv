@@ -1,4 +1,0 @@
-entry_id,employee,project,task,date,hours,budget_hours
-N1,EMP-1,Alpha,Task,2026-11-02,abc,100
-N2,EMP-1,Alpha,Task,2026-11-03,,100
-N3,EMP-1,Alpha,Task,2026-11-04,5,100
