@@ -1,4 +1,0 @@
-entry_id,employee,project,task,date,hours,budget_hours
-Z1,EMP-1,Unbudgeted,Discovery,2026-11-02,6,0
-Z2,EMP-2,Unbudgeted,Prototype,2026-11-03,4,0
-Z3,EMP-1,Normal,Build,2026-11-02,10,100
