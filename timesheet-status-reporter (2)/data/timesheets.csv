@@ -1,0 +1,298 @@
+entry_id,employee,project,task,date,hours,budget_hours
+TS-0001,EMP-101,Apollo CRM Revamp,Contact import tool development,2026-11-02,1.0,350
+TS-0002,EMP-101,Nimbus Cloud Audit,Security group review,2026-11-02,3.0,200
+TS-0003,EMP-102,Apollo CRM Revamp,Customer data model design,2026-11-02,1.0,350
+TS-0004,EMP-102,Apollo CRM Revamp,Sprint planning and backlog grooming,2026-11-02,4.5,350
+TS-0005,EMP-106,Orion Data Platform,Design ingestion pipeline,2026-11-02,3.0,200
+TS-0006,EMP-106,Orion Data Platform,Performance tuning of nightly load,2026-11-02,3.5,200
+TS-0007,EMP-107,Helios Mobile App,Offline sync development,2026-11-02,3.5,200
+TS-0008,EMP-108,Atlas Billing Migration,Fix rounding differences in totals,2026-11-02,4.0,160
+TS-0009,EMP-108,Atlas Billing Migration,Map legacy invoice fields,2026-11-02,1.5,160
+TS-0010,EMP-109,Atlas Billing Migration,Customer communication drafts,2026-11-02,5.0,160
+TS-0011,EMP-110,Helios Mobile App,iOS build and TestFlight release,2026-11-02,4.0,200
+TS-0012,EMP-111,Apollo CRM Revamp,Stakeholder demo preparation,2026-11-02,4.0,350
+TS-0013,EMP-112,Apollo CRM Revamp,Stakeholder demo preparation,2026-11-02,1.0,350
+TS-0014,EMP-103,Apollo CRM Revamp,Dashboard UI wireframes,2026-11-03,5.0,350
+TS-0015,EMP-105,Orion Data Platform,Build ETL jobs for sales data,2026-11-03,3.5,200
+TS-0016,EMP-105,Orion Data Platform,Data quality rule implementation,2026-11-03,4.0,200
+TS-0017,EMP-106,Helios Mobile App,Implement login and onboarding screens,2026-11-03,4.0,200
+TS-0018,EMP-107,Helios Mobile App,Offline sync development,2026-11-03,2.5,200
+TS-0019,EMP-107,Nimbus Cloud Audit,Inventory cloud resources,2026-11-03,3.0,200
+TS-0020,EMP-108,Helios Mobile App,App store submission checklist,2026-11-03,4.5,200
+TS-0021,EMP-110,Helios Mobile App,App store submission checklist,2026-11-03,4.0,200
+TS-0022,EMP-112,Apollo CRM Revamp,Write regression test cases,2026-11-03,2.0,350
+TS-0023,EMP-101,Nimbus Cloud Audit,Tagging standard proposal,2026-11-04,4.0,200
+TS-0024,EMP-103,Apollo CRM Revamp,Customer data model design,2026-11-04,3.5,350
+TS-0025,EMP-103,Apollo CRM Revamp,Build lead-scoring API,2026-11-04,3.0,350
+TS-0026,EMP-104,Zephyr Internal Portal,Collect requirements from HR team,2026-11-04,4.0,0
+TS-0027,EMP-107,Helios Mobile App,Fix Android crash on startup,2026-11-04,1.0,200
+TS-0028,EMP-108,Atlas Billing Migration,Cutover rehearsal,2026-11-04,1.0,160
+TS-0029,EMP-101,Nimbus Cloud Audit,Tagging standard proposal,2026-11-05,5.0,200
+TS-0030,EMP-102,Apollo CRM Revamp,Write regression test cases,2026-11-05,1.0,350
+TS-0031,EMP-102,Atlas Billing Migration,Update billing runbook,2026-11-05,1.5,160
+TS-0032,EMP-102,Atlas Billing Migration,Fix rounding differences in totals,2026-11-05,2.5,160
+TS-0033,EMP-103,Atlas Billing Migration,Update billing runbook,2026-11-05,2.5,160
+TS-0034,EMP-103,Atlas Billing Migration,Cutover rehearsal,2026-11-05,2.0,160
+TS-0035,EMP-105,Helios Mobile App,Offline sync development,2026-11-05,1.5,200
+TS-0036,EMP-106,Helios Mobile App,UI polish and accessibility fixes,2026-11-05,2.5,200
+TS-0037,EMP-107,Helios Mobile App,Beta tester bug triage,2026-11-05,3.0,200
+TS-0038,EMP-107,Helios Mobile App,Implement login and onboarding screens,2026-11-05,2.0,200
+TS-0039,EMP-107,Helios Mobile App,Beta tester bug triage,2026-11-05,2.0,200
+TS-0040,EMP-109,Atlas Billing Migration,Write migration scripts,2026-11-05,1.5,160
+TS-0041,EMP-112,Apollo CRM Revamp,Dashboard UI wireframes,2026-11-05,3.5,350
+TS-0042,EMP-103,Orion Data Platform,Document data lineage,2026-11-06,4.5,200
+TS-0043,EMP-105,Orion Data Platform,Data quality rule implementation,2026-11-06,5.0,200
+TS-0044,EMP-107,Nimbus Cloud Audit,Tagging standard proposal,2026-11-06,1.5,200
+TS-0045,EMP-110,Helios Mobile App,App store submission checklist,2026-11-06,1.0,200
+TS-0046,EMP-112,Apollo CRM Revamp,Fix bugs in contact merge feature,2026-11-06,3.5,350
+TS-0047,EMP-112,Apollo CRM Revamp,Stakeholder demo preparation,2026-11-06,4.0,350
+TS-0048,EMP-103,Apollo CRM Revamp,Dashboard UI wireframes,2026-11-09,1.0,350
+TS-0049,EMP-103,Apollo CRM Revamp,Fix bugs in contact merge feature,2026-11-09,2.0,350
+TS-0050,EMP-104,Orion Data Platform,Performance tuning of nightly load,2026-11-09,1.5,200
+TS-0051,EMP-105,Helios Mobile App,Beta tester bug triage,2026-11-09,4.5,200
+TS-0052,EMP-106,Helios Mobile App,Offline sync development,2026-11-09,3.0,200
+TS-0053,EMP-107,Nimbus Cloud Audit,Security group review,2026-11-09,3.5,200
+TS-0054,EMP-107,Nimbus Cloud Audit,Prepare audit findings report,2026-11-09,4.5,200
+TS-0055,EMP-108,Atlas Billing Migration,Validate tax calculations,2026-11-09,2.0,160
+TS-0056,EMP-108,Helios Mobile App,iOS build and TestFlight release,2026-11-09,2.5,200
+TS-0057,EMP-109,Orion Data Platform,Performance tuning of nightly load,2026-11-09,2.0,200
+TS-0058,EMP-110,Helios Mobile App,Push notification integration,2026-11-09,1.0,200
+TS-0059,EMP-111,Apollo CRM Revamp,Dashboard UI wireframes,2026-11-09,1.5,350
+TS-0060,EMP-101,Apollo CRM Revamp,Fix bugs in contact merge feature,2026-11-10,2.5,350
+TS-0061,EMP-103,Orion Data Platform,Sprint planning and backlog grooming,2026-11-10,5.0,200
+TS-0062,EMP-103,Orion Data Platform,Warehouse schema optimisation,2026-11-10,2.0,200
+TS-0063,EMP-105,Helios Mobile App,Implement login and onboarding screens,2026-11-10,3.0,200
+TS-0064,EMP-105,Orion Data Platform,Warehouse schema optimisation,2026-11-10,2.0,200
+TS-0065,EMP-106,Helios Mobile App,Beta tester bug triage,2026-11-10,4.5,200
+TS-0066,EMP-108,Atlas Billing Migration,Reconcile migrated invoices,2026-11-10,1.0,160
+TS-0067,EMP-108,Atlas Billing Migration,Write migration scripts,2026-11-10,5.0,160
+TS-0068,EMP-110,Helios Mobile App,App store submission checklist,2026-11-10,2.5,200
+TS-0069,EMP-110,Zephyr Internal Portal,Collect requirements from HR team,2026-11-10,4.5,0
+TS-0070,EMP-112,Apollo CRM Revamp,Dashboard UI wireframes,2026-11-10,4.5,350
+TS-0071,EMP-112,Nimbus Cloud Audit,Security group review,2026-11-10,2.5,200
+TS-0072,EMP-103,Atlas Billing Migration,Validate tax calculations,2026-11-11,3.0,160
+TS-0073,EMP-103,Atlas Billing Migration,Reconcile migrated invoices,2026-11-11,4.5,160
+TS-0074,EMP-105,Orion Data Platform,Pipeline monitoring setup,2026-11-11,1.5,200
+TS-0075,EMP-107,Nimbus Cloud Audit,Security group review,2026-11-11,2.5,200
+TS-0076,EMP-107,Nimbus Cloud Audit,Review IAM policies,2026-11-11,1.0,200
+TS-0077,EMP-108,Helios Mobile App,App store submission checklist,2026-11-11,4.0,200
+TS-0078,EMP-108,Helios Mobile App,App store submission checklist,2026-11-11,3.5,200
+TS-0079,EMP-110,Helios Mobile App,Implement login and onboarding screens,2026-11-11,3.5,200
+TS-0080,EMP-111,Apollo CRM Revamp,Fix bugs in contact merge feature,2026-11-11,5.0,350
+TS-0081,EMP-111,Nimbus Cloud Audit,Inventory cloud resources,2026-11-11,2.0,200
+TS-0082,EMP-112,Apollo CRM Revamp,Write regression test cases,2026-11-11,5.0,350
+TS-0083,EMP-112,Nimbus Cloud Audit,Cost optimisation analysis,2026-11-11,2.0,200
+TS-0084,EMP-102,Apollo CRM Revamp,Contact import tool development,2026-11-12,3.0,350
+TS-0085,EMP-103,Orion Data Platform,Pipeline monitoring setup,2026-11-12,2.5,200
+TS-0086,EMP-105,Helios Mobile App,UI polish and accessibility fixes,2026-11-12,3.5,200
+TS-0087,EMP-106,Helios Mobile App,App store submission checklist,2026-11-12,1.0,200
+TS-0088,EMP-106,Helios Mobile App,UI polish and accessibility fixes,2026-11-12,2.0,200
+TS-0089,EMP-107,Nimbus Cloud Audit,Tagging standard proposal,2026-11-12,4.0,200
+TS-0090,EMP-108,Atlas Billing Migration,Fix rounding differences in totals,2026-11-12,2.0,160
+TS-0091,EMP-108,Helios Mobile App,Push notification integration,2026-11-12,1.0,200
+TS-0092,EMP-109,Orion Data Platform,Data quality rule implementation,2026-11-12,2.0,200
+TS-0093,EMP-109,Orion Data Platform,Warehouse schema optimisation,2026-11-12,2.5,200
+TS-0094,EMP-110,Helios Mobile App,Push notification integration,2026-11-12,1.0,200
+TS-0095,EMP-110,Helios Mobile App,Beta tester bug triage,2026-11-12,3.5,200
+TS-0096,EMP-111,Apollo CRM Revamp,Data migration cutover support,2026-11-12,13.0,350
+TS-0097,EMP-112,Apollo CRM Revamp,Build lead-scoring API,2026-11-12,2.5,350
+TS-0098,EMP-101,Apollo CRM Revamp,Stakeholder demo preparation,2026-11-13,3.0,350
+TS-0099,EMP-103,Atlas Billing Migration,Validate tax calculations,2026-11-13,4.5,160
+TS-0100,EMP-109,Atlas Billing Migration,Customer communication drafts,2026-11-13,5.0,160
+TS-0101,EMP-110,Helios Mobile App,App store submission checklist,2026-11-13,2.0,200
+TS-0102,EMP-111,Apollo CRM Revamp,Dashboard UI wireframes,2026-11-13,1.0,350
+TS-0103,EMP-111,Apollo CRM Revamp,Fix bugs in contact merge feature,2026-11-13,2.5,350
+TS-0104,EMP-112,Nimbus Cloud Audit,Prepare audit findings report,2026-11-13,2.0,200
+TS-0105,EMP-112,Nimbus Cloud Audit,Security group review,2026-11-13,2.5,200
+TS-0106,EMP-102,Apollo CRM Revamp,Stakeholder demo preparation,2026-11-16,4.0,350
+TS-0107,EMP-103,Orion Data Platform,Warehouse schema optimisation,2026-11-16,5.0,200
+TS-0108,EMP-104,Zephyr Internal Portal,Prototype landing page,2026-11-16,1.0,0
+TS-0109,EMP-105,Orion Data Platform,Data quality rule implementation,2026-11-16,4.5,200
+TS-0110,EMP-106,Helios Mobile App,iOS build and TestFlight release,2026-11-16,4.0,200
+TS-0111,EMP-106,Helios Mobile App,Offline sync development,2026-11-16,3.0,200
+TS-0112,EMP-107,Helios Mobile App,App store submission checklist,2026-11-16,5.0,200
+TS-0113,EMP-107,Helios Mobile App,Rework payments screen after design change,2026-11-16,2.5,200
+TS-0114,EMP-108,Atlas Billing Migration,Customer communication drafts,2026-11-16,4.5,160
+TS-0115,EMP-109,Atlas Billing Migration,Map legacy invoice fields,2026-11-16,1.0,160
+TS-0116,EMP-111,Apollo CRM Revamp,Code review and refactoring,2026-11-16,4.0,350
+TS-0117,EMP-111,Nimbus Cloud Audit,Review IAM policies,2026-11-16,2.5,200
+TS-0118,EMP-112,Apollo CRM Revamp,Code review and refactoring,2026-11-16,2.5,350
+TS-0119,EMP-102,Apollo CRM Revamp,Fix bugs in contact merge feature,2026-11-17,2.0,350
+TS-0120,EMP-102,Atlas Billing Migration,Customer communication drafts,2026-11-17,1.0,160
+TS-0121,EMP-103,Atlas Billing Migration,Fix rounding differences in totals,2026-11-17,1.5,160
+TS-0122,EMP-103,Atlas Billing Migration,Update billing runbook,2026-11-17,3.0,160
+TS-0123,EMP-106,Orion Data Platform,Warehouse schema optimisation,2026-11-17,4.5,200
+TS-0124,EMP-107,Helios Mobile App,App store submission checklist,2026-11-17,4.0,200
+TS-0125,EMP-108,Atlas Billing Migration,Cutover rehearsal,2026-11-17,1.0,160
+TS-0126,EMP-108,Atlas Billing Migration,Write migration scripts,2026-11-17,4.0,160
+TS-0127,EMP-109,Atlas Billing Migration,Customer communication drafts,2026-11-17,2.0,160
+TS-0128,EMP-109,Atlas Billing Migration,Validate tax calculations,2026-11-17,4.5,160
+TS-0129,EMP-112,Apollo CRM Revamp,Sprint planning and backlog grooming,2026-11-17,4.5,350
+TS-0130,EMP-101,Nimbus Cloud Audit,Review IAM policies,2026-11-18,2.5,200
+TS-0131,EMP-102,Apollo CRM Revamp,Customer data model design,2026-11-18,4.0,350
+TS-0132,EMP-102,Atlas Billing Migration,Cutover rehearsal,2026-11-18,4.0,160
+TS-0133,EMP-104,Orion Data Platform,Document data lineage,2026-11-18,1.5,200
+TS-0134,EMP-106,Orion Data Platform,Document data lineage,2026-11-18,1.0,200
+TS-0135,EMP-106,Orion Data Platform,Sprint planning and backlog grooming,2026-11-18,4.5,200
+TS-0136,EMP-107,Helios Mobile App,Overnight production release and rollback verification,2026-11-18,24.0,200
+TS-0137,EMP-108,Helios Mobile App,iOS build and TestFlight release,2026-11-18,5.0,200
+TS-0138,EMP-109,Orion Data Platform,Data quality rule implementation,2026-11-18,4.5,200
+TS-0139,EMP-111,Nimbus Cloud Audit,Prepare audit findings report,2026-11-18,3.0,200
+TS-0140,EMP-103,Apollo CRM Revamp,Write regression test cases,2026-11-19,1.5,350
+TS-0141,EMP-103,Apollo CRM Revamp,Write regression test cases,2026-11-19,3.5,350
+TS-0142,EMP-103,Orion Data Platform,Data quality rule implementation,2026-11-19,1.0,200
+TS-0143,EMP-104,Orion Data Platform,Warehouse schema optimisation,2026-11-19,5.0,200
+TS-0144,EMP-105,Orion Data Platform,Fix failing batch jobs,2026-11-19,2.5,200
+TS-0145,EMP-106,Helios Mobile App,UI polish and accessibility fixes,2026-11-19,2.5,200
+TS-0146,EMP-108,Atlas Billing Migration,Validate tax calculations,2026-11-19,3.5,160
+TS-0147,EMP-108,Helios Mobile App,UI polish and accessibility fixes,2026-11-19,4.0,200
+TS-0148,EMP-109,Atlas Billing Migration,Update billing runbook,2026-11-19,1.0,160
+TS-0149,EMP-109,Orion Data Platform,Data quality rule implementation,2026-11-19,2.0,200
+TS-0150,EMP-110,Helios Mobile App,Offline sync development,2026-11-19,3.0,200
+TS-0151,EMP-101,Apollo CRM Revamp,Sprint planning and backlog grooming,2026-11-20,1.0,350
+TS-0152,EMP-101,Apollo CRM Revamp,Fix bugs in contact merge feature,2026-11-20,4.5,350
+TS-0153,EMP-103,Atlas Billing Migration,Update billing runbook,2026-11-20,1.5,160
+TS-0154,EMP-106,Orion Data Platform,Document data lineage,2026-11-20,3.0,200
+TS-0155,EMP-107,Helios Mobile App,Fix Android crash on startup,2026-11-20,2.5,200
+TS-0156,EMP-107,Helios Mobile App,Rework payments screen after design change,2026-11-20,4.5,200
+TS-0157,EMP-109,Atlas Billing Migration,Customer communication drafts,2026-11-20,4.5,160
+TS-0158,EMP-110,Helios Mobile App,Fix Android crash on startup,2026-11-20,4.0,200
+TS-0159,EMP-103,Orion Data Platform,Pipeline monitoring setup,2026-11-23,4.5,200
+TS-0160,EMP-109,Atlas Billing Migration,Validate tax calculations,2026-11-23,1.0,160
+TS-0161,EMP-109,Orion Data Platform,Sprint planning and backlog grooming,2026-11-23,4.0,200
+TS-0162,EMP-110,Helios Mobile App,Offline sync development,2026-11-23,5.0,200
+TS-0163,EMP-111,Apollo CRM Revamp,Contact import tool development,2026-11-23,1.0,350
+TS-0164,EMP-111,Apollo CRM Revamp,Contact import tool development,2026-11-23,1.0,350
+TS-0165,EMP-112,Apollo CRM Revamp,Sprint planning and backlog grooming,2026-11-23,5.0,350
+TS-0166,EMP-101,Nimbus Cloud Audit,Inventory cloud resources,2026-11-24,1.5,200
+TS-0167,EMP-102,Apollo CRM Revamp,Fix bugs in contact merge feature,2026-11-24,4.5,350
+TS-0168,EMP-102,Apollo CRM Revamp,Code review and refactoring,2026-11-24,2.0,350
+TS-0169,EMP-103,Atlas Billing Migration,Cutover rehearsal,2026-11-24,6.0,160
+TS-0170,EMP-103,Orion Data Platform,Emergency fix for broken nightly load,2026-11-24,7.5,200
+TS-0171,EMP-108,Atlas Billing Migration,Validate tax calculations,2026-11-24,4.5,160
+TS-0172,EMP-111,Apollo CRM Revamp,Code review and refactoring,2026-11-24,1.0,350
+TS-0173,EMP-112,Apollo CRM Revamp,Code review and refactoring,2026-11-24,5.0,350
+TS-0174,EMP-112,Nimbus Cloud Audit,Review IAM policies,2026-11-24,1.0,200
+TS-0175,EMP-101,Nimbus Cloud Audit,Tagging standard proposal,2026-11-25,5.0,200
+TS-0176,EMP-101,Nimbus Cloud Audit,Tagging standard proposal,2026-11-25,3.0,200
+TS-0177,EMP-102,Apollo CRM Revamp,Contact import tool development,2026-11-25,3.5,350
+TS-0178,EMP-103,Orion Data Platform,Build ETL jobs for sales data,2026-11-25,5.0,200
+TS-0179,EMP-105,Helios Mobile App,UI polish and accessibility fixes,2026-11-25,5.0,200
+TS-0180,EMP-106,Orion Data Platform,Data quality rule implementation,2026-11-25,1.0,200
+TS-0181,EMP-107,Nimbus Cloud Audit,Inventory cloud resources,2026-11-25,3.5,200
+TS-0182,EMP-108,Atlas Billing Migration,Reconcile migrated invoices,2026-11-25,2.0,160
+TS-0183,EMP-108,Atlas Billing Migration,Map legacy invoice fields,2026-11-25,3.5,160
+TS-0184,EMP-110,Helios Mobile App,Offline sync development,2026-11-25,3.0,200
+TS-0185,EMP-110,Helios Mobile App,Rework payments screen after design change,2026-11-25,4.5,200
+TS-0186,EMP-111,Apollo CRM Revamp,Stakeholder demo preparation,2026-11-25,1.5,350
+TS-0187,EMP-111,Nimbus Cloud Audit,Tagging standard proposal,2026-11-25,5.0,200
+TS-0188,EMP-101,Apollo CRM Revamp,Build lead-scoring API,2026-11-26,2.5,350
+TS-0189,EMP-101,Apollo CRM Revamp,Stakeholder demo preparation,2026-11-26,1.5,350
+TS-0190,EMP-101,Nimbus Cloud Audit,Inventory cloud resources,2026-11-26,1.5,200
+TS-0191,EMP-102,Apollo CRM Revamp,Fix bugs in contact merge feature,2026-11-26,1.5,350
+TS-0192,EMP-103,Apollo CRM Revamp,Fix bugs in contact merge feature,2026-11-26,3.5,350
+TS-0193,EMP-103,Atlas Billing Migration,Customer communication drafts,2026-11-26,3.0,160
+TS-0194,EMP-103,Orion Data Platform,Document data lineage,2026-11-26,1.5,200
+TS-0195,EMP-105,Orion Data Platform,Pipeline monitoring setup,2026-11-26,3.5,200
+TS-0196,EMP-106,Orion Data Platform,Warehouse schema optimisation,2026-11-26,1.0,200
+TS-0197,EMP-107,Helios Mobile App,App store submission checklist,2026-11-26,4.0,200
+TS-0198,EMP-107,Helios Mobile App,App store submission checklist,2026-11-26,1.0,200
+TS-0199,EMP-107,Nimbus Cloud Audit,Prepare audit findings report,2026-11-26,3.0,200
+TS-0200,EMP-112,Nimbus Cloud Audit,Review IAM policies,2026-11-26,2.5,200
+TS-0201,EMP-101,Apollo CRM Revamp,Sprint planning and backlog grooming,2026-11-27,2.5,350
+TS-0202,EMP-102,Apollo CRM Revamp,Customer data model design,2026-11-27,1.0,350
+TS-0203,EMP-102,Apollo CRM Revamp,Code review and refactoring,2026-11-27,1.5,350
+TS-0204,EMP-102,Atlas Billing Migration,Map legacy invoice fields,2026-11-27,4.0,160
+TS-0205,EMP-103,Orion Data Platform,Design ingestion pipeline,2026-11-27,5.0,200
+TS-0206,EMP-105,Helios Mobile App,Offline sync development,2026-11-27,5.0,200
+TS-0207,EMP-105,Helios Mobile App,iOS build and TestFlight release,2026-11-27,1.0,200
+TS-0208,EMP-106,Orion Data Platform,Sprint planning and backlog grooming,2026-11-27,4.0,200
+TS-0209,EMP-106,Orion Data Platform,Sprint planning and backlog grooming,2026-11-27,1.0,200
+TS-0210,EMP-108,Helios Mobile App,Rework payments screen after design change,2026-11-27,4.0,200
+TS-0211,EMP-110,Zephyr Internal Portal,Evaluate SSO options,2026-11-27,4.5,0
+TS-0212,EMP-111,Apollo CRM Revamp,Build lead-scoring API,2026-11-27,2.5,350
+TS-0213,EMP-111,Nimbus Cloud Audit,Tagging standard proposal,2026-11-27,4.0,200
+TS-0214,EMP-101,Nimbus Cloud Audit,Inventory cloud resources,2026-11-30,3.0,200
+TS-0215,EMP-102,Atlas Billing Migration,Update billing runbook,2026-11-30,2.0,160
+TS-0216,EMP-102,Atlas Billing Migration,Reconcile migrated invoices,2026-11-30,3.5,160
+TS-0217,EMP-103,Apollo CRM Revamp,Customer data model design,2026-11-30,1.5,350
+TS-0218,EMP-103,Apollo CRM Revamp,Build lead-scoring API,2026-11-30,3.5,350
+TS-0219,EMP-108,Atlas Billing Migration,Map legacy invoice fields,2026-11-30,1.0,160
+TS-0220,EMP-110,Helios Mobile App,Rework payments screen after design change,2026-11-30,4.0,200
+TS-0221,EMP-111,Apollo CRM Revamp,Build lead-scoring API,2026-11-30,2.0,350
+TS-0222,EMP-112,Apollo CRM Revamp,Customer data model design,2026-11-30,2.0,350
+TS-0223,EMP-102,Atlas Billing Migration,Customer communication drafts,2026-12-01,1.0,160
+TS-0224,EMP-102,Atlas Billing Migration,Fix rounding differences in totals,2026-12-01,5.0,160
+TS-0225,EMP-102,Atlas Billing Migration,Validate tax calculations,2026-12-01,2.0,160
+TS-0226,EMP-103,Apollo CRM Revamp,Stakeholder demo preparation,2026-12-01,2.0,350
+TS-0227,EMP-103,Orion Data Platform,Performance tuning of nightly load,2026-12-01,1.0,200
+TS-0228,EMP-108,Helios Mobile App,Fix Android crash on startup,2026-12-01,3.5,200
+TS-0229,EMP-109,Atlas Billing Migration,Customer communication drafts,2026-12-01,1.5,160
+TS-0230,EMP-109,Orion Data Platform,Warehouse schema optimisation,2026-12-01,2.0,200
+TS-0231,EMP-110,Helios Mobile App,Fix Android crash on startup,2026-12-01,3.0,200
+TS-0232,EMP-111,Apollo CRM Revamp,Sprint planning and backlog grooming,2026-12-01,3.0,350
+TS-0233,EMP-101,Apollo CRM Revamp,Sprint planning and backlog grooming,2026-12-02,2.5,350
+TS-0234,EMP-101,Apollo CRM Revamp,Dashboard UI wireframes,2026-12-02,3.0,350
+TS-0235,EMP-102,Atlas Billing Migration,Customer communication drafts,2026-12-02,1.5,160
+TS-0236,EMP-104,Zephyr Internal Portal,Initial discovery workshop (unplanned request),2026-12-02,3.0,0
+TS-0237,EMP-105,Helios Mobile App,Push notification integration,2026-12-02,2.0,200
+TS-0238,EMP-106,Helios Mobile App,iOS build and TestFlight release,2026-12-02,0.5,200
+TS-0239,EMP-108,Helios Mobile App,Fix Android crash on startup,2026-12-02,1.5,200
+TS-0240,EMP-110,Helios Mobile App,Rework payments screen after design change,2026-12-02,5.0,200
+TS-0241,EMP-101,Apollo CRM Revamp,Dashboard UI wireframes,2026-12-03,4.0,350
+TS-0242,EMP-102,Apollo CRM Revamp,Write regression test cases,2026-12-03,3.0,350
+TS-0243,EMP-102,Atlas Billing Migration,Reconcile migrated invoices,2026-12-03,5.0,160
+TS-0244,EMP-103,Atlas Billing Migration,Map legacy invoice fields,2026-12-03,1.0,160
+TS-0245,EMP-106,Orion Data Platform,Data quality rule implementation,2026-12-03,4.0,200
+TS-0246,EMP-111,Apollo CRM Revamp,Sprint planning and backlog grooming,2026-12-03,5.0,350
+TS-0247,EMP-104,Orion Data Platform,Data quality rule implementation,2026-12-04,3.5,200
+TS-0248,EMP-105,Helios Mobile App,Implement login and onboarding screens,2026-12-04,4.0,200
+TS-0249,EMP-106,Helios Mobile App,Beta tester bug triage,2026-12-04,3.0,200
+TS-0250,EMP-108,Helios Mobile App,iOS build and TestFlight release,2026-12-04,4.5,200
+TS-0251,EMP-110,Helios Mobile App,iOS build and TestFlight release,2026-12-04,1.0,200
+TS-0252,EMP-101,Nimbus Cloud Audit,Prepare audit findings report,2026-12-07,1.0,200
+TS-0253,EMP-103,Atlas Billing Migration,Reconcile migrated invoices,2026-12-07,2.5,160
+TS-0254,EMP-103,Atlas Billing Migration,Cutover rehearsal,2026-12-07,2.0,160
+TS-0255,EMP-103,Atlas Billing Migration,Cutover rehearsal,2026-12-07,2.5,160
+TS-0256,EMP-105,Helios Mobile App,Rework payments screen after design change,2026-12-07,2.0,200
+TS-0257,EMP-105,Helios Mobile App,Implement login and onboarding screens,2026-12-07,3.5,200
+TS-0258,EMP-106,Helios Mobile App,Beta tester bug triage,2026-12-07,1.5,200
+TS-0259,EMP-109,Atlas Billing Migration,Reconcile migrated invoices,2026-12-07,1.5,160
+TS-0260,EMP-109,Atlas Billing Migration,Customer communication drafts,2026-12-07,2.5,160
+TS-0261,EMP-110,Helios Mobile App,App store submission checklist,2026-12-07,3.0,200
+TS-0262,EMP-111,Apollo CRM Revamp,Code review and refactoring,2026-12-07,4.0,350
+TS-0263,EMP-111,Nimbus Cloud Audit,Prepare audit findings report,2026-12-07,2.5,200
+TS-0264,EMP-103,Apollo CRM Revamp,Customer data model design,2026-12-08,1.0,350
+TS-0265,EMP-103,Orion Data Platform,Build ETL jobs for sales data,2026-12-08,4.5,200
+TS-0266,EMP-103,Orion Data Platform,Build ETL jobs for sales data,2026-12-08,1.5,200
+TS-0267,EMP-106,Helios Mobile App,iOS build and TestFlight release,2026-12-08,5.0,200
+TS-0268,EMP-109,Orion Data Platform,Sprint planning and backlog grooming,2026-12-08,5.0,200
+TS-0269,EMP-111,Nimbus Cloud Audit,Review IAM policies,2026-12-08,1.0,200
+TS-0270,EMP-102,Apollo CRM Revamp,Sprint planning and backlog grooming,2026-12-09,1.0,350
+TS-0271,EMP-102,Apollo CRM Revamp,Build lead-scoring API,2026-12-09,2.5,350
+TS-0272,EMP-103,Atlas Billing Migration,Validate tax calculations,2026-12-09,2.5,160
+TS-0273,EMP-104,Orion Data Platform,Warehouse schema optimisation,2026-12-09,3.0,200
+TS-0274,EMP-105,Orion Data Platform,Warehouse schema optimisation,2026-12-09,3.0,200
+TS-0275,EMP-105,Orion Data Platform,Build ETL jobs for sales data,2026-12-09,5.0,200
+TS-0276,EMP-108,Atlas Billing Migration,Update billing runbook,2026-12-09,3.0,160
+TS-0277,EMP-109,Atlas Billing Migration,Cutover rehearsal,2026-12-09,3.0,160
+TS-0278,EMP-112,Apollo CRM Revamp,Dashboard UI wireframes,2026-12-09,1.0,350
+TS-0279,EMP-102,Apollo CRM Revamp,Code review and refactoring,2026-12-10,3.5,350
+TS-0280,EMP-103,Atlas Billing Migration,Fix rounding differences in totals,2026-12-10,1.0,160
+TS-0281,EMP-103,Orion Data Platform,Sprint planning and backlog grooming,2026-12-10,3.0,200
+TS-0282,EMP-104,Zephyr Internal Portal,Prototype landing page,2026-12-10,1.0,0
+TS-0283,EMP-105,Orion Data Platform,Data quality rule implementation,2026-12-10,4.0,200
+TS-0284,EMP-107,Nimbus Cloud Audit,Review IAM policies,2026-12-10,1.5,200
+TS-0285,EMP-109,Atlas Billing Migration,Update billing runbook,2026-12-10,4.0,160
+TS-0286,EMP-109,Orion Data Platform,Document data lineage,2026-12-10,3.0,200
+TS-0287,EMP-110,Helios Mobile App,iOS build and TestFlight release,2026-12-10,3.5,200
+TS-0288,EMP-101,Apollo CRM Revamp,Stakeholder demo preparation,2026-12-11,2.5,350
+TS-0289,EMP-101,Apollo CRM Revamp,Fix bugs in contact merge feature,2026-12-11,2.0,350
+TS-0290,EMP-103,Apollo CRM Revamp,Code review and refactoring,2026-12-11,3.0,350
+TS-0291,EMP-103,Atlas Billing Migration,Fix rounding differences in totals,2026-12-11,2.5,160
+TS-0292,EMP-104,Orion Data Platform,Performance tuning of nightly load,2026-12-11,3.5,200
+TS-0293,EMP-104,Orion Data Platform,Data quality rule implementation,2026-12-11,2.0,200
+TS-0294,EMP-105,Helios Mobile App,Push notification integration,2026-12-11,3.5,200
+TS-0295,EMP-105,Orion Data Platform,Document data lineage,2026-12-11,3.0,200
+TS-0296,EMP-109,Orion Data Platform,Build ETL jobs for sales data,2026-12-11,3.5,200
+TS-0297,EMP-112,Apollo CRM Revamp,Build lead-scoring API,2026-12-11,2.0,350
